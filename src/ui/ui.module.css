@@ -1,0 +1,58 @@
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  padding: var(--gutter);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: var(--radius-m);
+  border: 1px solid var(--copper);
+  background: var(--copper);
+  color: var(--surface);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.button:hover {
+  background: color-mix(in srgb, var(--copper) 88%, var(--ink));
+}
+.ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.ghost:hover {
+  background: var(--surface-2);
+}
+.small {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+.glyph {
+  flex: 0 0 auto;
+  display: inline-block;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ring {
+  flex: 0 0 auto;
+}

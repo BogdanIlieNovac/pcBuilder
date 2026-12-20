@@ -1,0 +1,175 @@
+.page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px var(--gutter) 64px;
+  display: grid;
+  gap: 28px;
+}
+
+.hero {
+  display: grid;
+  gap: 10px;
+}
+.hero h1 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 700;
+}
+.lede {
+  color: var(--muted);
+  max-width: 62ch;
+  font-size: 16px;
+  margin: 0;
+}
+.ticks {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+.tickRow {
+  display: flex;
+  gap: 3px;
+}
+
+.continue {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.continue h2 {
+  font-size: 18px;
+}
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.grow {
+  flex: 1;
+  min-width: 220px;
+  display: grid;
+  gap: 2px;
+}
+
+.meet {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 16px;
+  align-items: stretch;
+}
+.meetStage {
+  height: 440px;
+}
+.callouts {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+.callouts h2 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+.callout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-m);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  text-decoration: none;
+  color: var(--ink);
+}
+.callout:hover,
+.callout:focus-visible {
+  border-color: var(--copper);
+}
+.callout svg {
+  color: var(--copper);
+  flex: 0 0 auto;
+}
+.calloutText {
+  display: grid;
+  line-height: 1.3;
+  min-width: 0;
+}
+.calloutText small {
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.track {
+  display: grid;
+  gap: 12px;
+}
+.trackHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.trackIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-m);
+  display: grid;
+  place-items: center;
+  color: var(--track);
+  background: color-mix(in srgb, var(--track) 14%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--track) 35%, var(--line));
+}
+.trackHead h2 {
+  font-size: 20px;
+}
+.trackHead p {
+  margin: 0;
+  color: var(--muted);
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+}
+.tile {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 10px;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: var(--radius-m);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  text-decoration: none;
+  color: var(--ink);
+  border-left: 3px solid var(--track);
+}
+.tile:hover,
+.tile:focus-visible {
+  background: color-mix(in srgb, var(--track) 7%, var(--surface));
+}
+.tileNum {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+.tileTitle {
+  grid-column: 1 / -1;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+@media (max-width: 860px) {
+  .meet {
+    grid-template-columns: 1fr;
+  }
+  .meetStage {
+    height: 340px;
+  }
+}

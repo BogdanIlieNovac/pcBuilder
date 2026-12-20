@@ -1,0 +1,14 @@
+.stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  min-height: 320px;
+}
+.canvas {
+  position: absolute !important;
+  inset: 0;
+  z-index: 0;
+}

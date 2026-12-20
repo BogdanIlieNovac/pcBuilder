@@ -1,0 +1,36 @@
+.wrap {
+  display: grid;
+  gap: 8px;
+}
+.summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.summary strong {
+  font-family: var(--font-display);
+  font-size: 16px;
+}
+.summary span {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+}
+.track {
+  display: flex;
+  gap: 4px;
+}
+.segment {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--line);
+  transition: background 300ms ease;
+}
+.filled {
+  background: var(--track-plan);
+}
+.complete {
+  background: var(--ok);
+}

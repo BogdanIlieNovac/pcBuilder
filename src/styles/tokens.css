@@ -1,0 +1,65 @@
+/* Design tokens, after ESP32 Labs: calm surfaces, a copper accent, Archivo + IBM Plex Mono.
+   Components read colour only through these (plus color-mix over them), never raw values. */
+:root {
+  --bg: #eef1f0;
+  --surface: #f8faf9;
+  --surface-2: #e4e9e7;
+  --ink: #18221f;
+  --muted: #56645f;
+  --line: #c9d2ce;
+  --copper: #b0601f;
+  --ok: #1f7a4a;
+  --warn: #a05a00;
+  --danger: #b3261e;
+
+  /* One colour per guide track. */
+  --track-plan: #2f6f9f;
+  --track-assemble: var(--copper);
+  --track-power: var(--ok);
+
+  --font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --leading: 1.55;
+
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 12px;
+  --gutter: 16px;
+  --topbar-h: 56px;
+  --focus-ring: 2px solid var(--copper);
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #0f1513;
+    --surface: #161e1b;
+    --surface-2: #1d2724;
+    --ink: #e4ebe7;
+    --muted: #9aaba4;
+    --line: #2b3833;
+    --copper: #e39a5c;
+    --ok: #5fcf8f;
+    --warn: #f0b85a;
+    --danger: #ff8a80;
+    --track-plan: #7fb4e0;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #0f1513;
+  --surface: #161e1b;
+  --surface-2: #1d2724;
+  --ink: #e4ebe7;
+  --muted: #9aaba4;
+  --line: #2b3833;
+  --copper: #e39a5c;
+  --ok: #5fcf8f;
+  --warn: #f0b85a;
+  --danger: #ff8a80;
+  --track-plan: #7fb4e0;
+  color-scheme: dark;
+}
